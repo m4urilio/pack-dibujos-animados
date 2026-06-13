@@ -3,76 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>50 Dibujos Animados para niños con TEA — Pack educativo en vídeo</title>
-<meta name="description" content="50 capítulos de dibujos animados educativos pensados para niños con TEA: emociones, lenguaje y rutinas, sin estímulos abrumadores. Acceso inmediato.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23F8D008' stroke='%231A1A22' stroke-width='4'/><text x='32' y='46' font-size='36' text-anchor='middle' font-family='serif'>▶</text></svg>">
-
-<!-- ============================================================
-     FUENTES
-============================================================ -->
+<title>DibujosTEA — Vídeos educativos para niños con TEA</title>
+<meta name="description" content="Tu plataforma de dibujos animados educativos para niños con TEA. Emociones, lenguaje, rutinas y más — en cualquier dispositivo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23F8D008' stroke='%231A1A22' stroke-width='4'/><text x='32' y='46' font-size='36' text-anchor='middle'>▶</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Ranchers&family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet"></noscript>
-
-<!-- ============================================================
-     META PIXEL  — substitua pelo ID real
-============================================================ -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', 'SEU_PIXEL_ID_AQUI');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=SEU_PIXEL_ID_AQUI&ev=PageView&noscript=1"/></noscript>
-
-<!-- ============================================================
-     UTMIFY — substitua pelo ID real
-============================================================ -->
-<script>window.pixelId = "SEU_UTMIFY_ID_AQUI";</script>
-<script async defer src="https://cdn.utmify.com.br/scripts/pixel/pixel.js"></script>
-<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
-
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Ranchers&family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
 /* ============================================================
    TOKENS
 ============================================================ */
 :root{
   --cream:#F8F8F0;
-  --cream-2:#FDFDF8;
   --ink:#1A1A22;
   --coral:#F86858;
   --mint:#68C8A8;
   --yellow:#F8D008;
   --green:#78B868;
   --cyan:#58C0C8;
-  --shadow:4px 4px 0 var(--ink);
-  --shadow-lg:6px 6px 0 var(--ink);
-  --shadow-sm:3px 3px 0 var(--ink);
   --b:3px solid var(--ink);
   --b-thick:4px solid var(--ink);
+  --sh:4px 4px 0 var(--ink);
+  --sh-lg:6px 6px 0 var(--ink);
+  --sh-sm:3px 3px 0 var(--ink);
 }
 @media(min-width:768px){
   :root{
-    --shadow:6px 6px 0 var(--ink);
-    --shadow-lg:9px 9px 0 var(--ink);
-    --shadow-sm:4px 4px 0 var(--ink);
     --b:4px solid var(--ink);
-    --b-thick:6px solid var(--ink);
+    --b-thick:5px solid var(--ink);
+    --sh:6px 6px 0 var(--ink);
+    --sh-lg:9px 9px 0 var(--ink);
+    --sh-sm:4px 4px 0 var(--ink);
   }
 }
-
-/* ============================================================
-   RESET / BASE
-============================================================ */
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
@@ -80,302 +45,331 @@ body{
   background:var(--cream);
   color:var(--ink);
   font-weight:600;
-  line-height:1.55;
   overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
 }
-body::before{
-  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background-image:radial-gradient(var(--ink) 1.3px, transparent 1.3px);
-  background-size:26px 26px;opacity:.04;
-}
-h1,h2,h3{font-family:'Fredoka',sans-serif;line-height:1.08;font-weight:700}
-.display{font-family:'Ranchers',cursive;font-weight:400;letter-spacing:.5px;line-height:.95}
+/* dot grid */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:radial-gradient(var(--ink) 1.2px,transparent 1.2px);
+  background-size:24px 24px;opacity:.04}
+h1,h2,h3,h4{font-family:'Fredoka',sans-serif;line-height:1.1;font-weight:700}
+.display{font-family:'Ranchers',cursive;font-weight:400}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
-@media(min-width:768px){.wrap{padding:0 24px}}
-.tag{font-family:'Fredoka',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}
-
-/* ============================================================
-   BUTTONS
-============================================================ */
-.btn{
-  display:inline-flex;align-items:center;gap:8px;
-  font-family:'Fredoka',sans-serif;font-weight:700;font-size:.92rem;
-  text-transform:uppercase;letter-spacing:.04em;
-  background:var(--ink);color:#fff;
-  padding:13px 20px;border:var(--b);border-radius:12px;
-  box-shadow:var(--shadow);cursor:pointer;
-  transition:transform .12s ease,box-shadow .12s ease;
-  -webkit-tap-highlight-color:transparent;
-}
-@media(min-width:768px){.btn{font-size:1.05rem;padding:16px 28px;border-radius:14px;gap:10px}}
-.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
-@media(hover:hover){.btn:hover{transform:translate(6px,6px);box-shadow:0 0 0 var(--ink)}}
-.btn.yellow{background:var(--yellow);color:var(--ink)}
-.btn.coral{background:var(--coral);color:#fff}
-.btn.green{background:var(--green);color:#fff}
-.btn.cyan{background:var(--cyan);color:#fff}
-.btn .arrow{transition:transform .2s}
-@media(hover:hover){.btn:hover .arrow{transform:translateX(4px)}}
-
-/* ============================================================
-   STICKERS
-============================================================ */
-.sticker{
-  display:inline-flex;align-items:center;gap:6px;
-  background:#fff;border:var(--b);border-radius:8px;
-  padding:6px 11px;box-shadow:var(--shadow-sm);
-  font-family:'Fredoka',sans-serif;font-weight:600;
-  font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;
-}
-@media(min-width:768px){.sticker{gap:8px;border-radius:10px;padding:8px 16px;font-size:.85rem}}
-.rot-l{transform:rotate(-3deg)}
-.rot-r{transform:rotate(3deg)}
+img{display:block;max-width:100%}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){.wrap{padding:0 28px}}
 
 /* ============================================================
    HEADER
 ============================================================ */
-header{position:sticky;top:0;z-index:50;background:var(--cream-2);border-bottom:var(--b-thick)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:58px}
-@media(min-width:768px){.nav{height:72px}}
-.logo{display:flex;align-items:center;gap:9px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;line-height:1.1}
-@media(min-width:768px){.logo{gap:12px;font-size:1.35rem}}
+header{
+  position:sticky;top:0;z-index:100;
+  background:var(--ink);
+  border-bottom:var(--b-thick);
+  border-color:var(--yellow);
+}
+.nav{display:flex;align-items:center;gap:12px;height:60px}
+@media(min-width:768px){.nav{height:70px;gap:20px}}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .logo .mark{
-  width:36px;height:36px;background:var(--yellow);border:var(--b);
-  border-radius:8px;display:grid;place-items:center;transform:rotate(-4deg);
-  box-shadow:var(--shadow-sm);font-size:1.2rem;flex-shrink:0;
+  width:34px;height:34px;background:var(--yellow);
+  border:var(--b);border-radius:8px;
+  display:grid;place-items:center;font-size:1rem;
+  box-shadow:var(--sh-sm);transform:rotate(-4deg);flex-shrink:0;
 }
-@media(min-width:768px){.logo .mark{width:44px;height:44px;border-radius:10px;font-size:1.5rem}}
-.nav-right .btn{font-size:.78rem;padding:8px 13px;box-shadow:var(--shadow-sm)}
-@media(min-width:480px){.nav-right .btn{font-size:.85rem;padding:10px 16px}}
-@media(min-width:768px){.nav-right .btn{font-size:.88rem;padding:11px 20px}}
+@media(min-width:768px){.logo .mark{width:40px;height:40px;font-size:1.2rem}}
+.logo-text{font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;color:#fff;line-height:1}
+@media(min-width:768px){.logo-text{font-size:1.3rem}}
+.logo-text span{color:var(--yellow)}
 
-/* ============================================================
-   HERO (fundo creme)
-============================================================ */
-.hero{position:relative;padding:36px 0 42px;overflow:hidden}
-@media(min-width:768px){.hero{padding:64px 0 70px}}
-.hero .wrap{position:relative;z-index:2;text-align:center}
-.hero h1{font-size:clamp(1.65rem,5vw,4rem);margin:14px 0 6px;line-height:1.05}
-@media(min-width:768px){.hero h1{margin:22px 0 8px}}
-.hero h1 .hl{
-  display:inline-block;color:#fff;background:var(--coral);
-  border:var(--b);border-radius:12px;padding:0 12px;
-  box-shadow:var(--shadow);transform:rotate(-1.5deg);
+/* category nav */
+.cat-nav{display:none;align-items:center;gap:4px;flex:1;overflow:hidden}
+@media(min-width:768px){.cat-nav{display:flex}}
+.cat-btn{
+  font-family:'Fredoka',sans-serif;font-size:.82rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.05em;
+  padding:6px 12px;border-radius:8px;border:2px solid transparent;
+  color:rgba(255,255,255,.7);cursor:pointer;white-space:nowrap;
+  transition:all .15s;
 }
-@media(min-width:768px){.hero h1 .hl{border-radius:16px;padding:0 18px}}
-.hero .sub{font-size:clamp(.9rem,2.2vw,1.25rem);max-width:640px;margin:12px auto 0;font-weight:700}
-.hero-media{margin:24px auto 28px;max-width:420px;width:90%;border:var(--b-thick);border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden;background:var(--ink)}
-@media(min-width:768px){.hero-media{max-width:520px;border-radius:22px}}
-.hero-media img{width:100%;height:auto;display:block}
-.hero-media .placeholder{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;background:linear-gradient(135deg,#1A1A22 0%,#2d2d3a 100%)}
-.hero-media .placeholder .play-ico{width:56px;height:56px;border:3px solid var(--yellow);border-radius:50%;display:grid;place-items:center;font-size:1.5rem}
-.micro{font-size:.8rem;font-weight:700;opacity:.75;margin-top:6px}
-
-/* decorative shapes */
-.shape{position:absolute;z-index:1;pointer-events:none;display:none}
-@media(min-width:768px){
-  .shape{display:block}
-  .s1{top:60px;left:4%}.s2{top:120px;right:5%}
-  .s3{bottom:40px;left:8%}.s4{bottom:90px;right:9%}
+.cat-btn:hover,.cat-btn.active{
+  background:var(--yellow);color:var(--ink);
+  border-color:var(--yellow);
 }
 
-/* ============================================================
-   SOCIAL PROOF BAR (fundo verde-água)
-============================================================ */
-.proofbar{background:var(--mint);border-top:var(--b-thick);border-bottom:var(--b-thick);padding:28px 0}
-@media(min-width:768px){.proofbar{padding:36px 0}}
-.proof-header{text-align:center;margin-bottom:22px}
-@media(min-width:768px){.proof-header{margin-bottom:30px}}
-.proof-header h2{font-size:clamp(1.5rem,4vw,3rem);color:var(--ink)}
-.proof-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-@media(min-width:720px){.proof-grid{grid-template-columns:repeat(4,1fr);gap:16px}}
-.t-card{background:#fff;border:var(--b);border-radius:12px;padding:14px;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease}
-@media(min-width:768px){
-  .t-card:nth-child(odd){transform:rotate(-1.5deg)}
-  .t-card:nth-child(even){transform:rotate(1.5deg)}
+.nav-right{display:flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;
+  font-family:'Fredoka',sans-serif;font-weight:700;font-size:.85rem;
+  text-transform:uppercase;letter-spacing:.04em;
+  padding:9px 16px;border:var(--b);border-radius:10px;
+  box-shadow:var(--sh-sm);cursor:pointer;
+  transition:transform .12s,box-shadow .12s;
+  -webkit-tap-highlight-color:transparent;
 }
-@media(hover:hover){.t-card:hover{transform:translateY(-6px) rotate(0deg)!important;box-shadow:var(--shadow-lg)}}
-.t-stars{color:var(--coral);font-size:.9rem;letter-spacing:2px}
-.t-text{font-size:.84rem;margin:6px 0 8px;font-weight:700}
-.t-name{display:flex;align-items:center;gap:6px;font-size:.76rem;font-family:'Fredoka',sans-serif;text-transform:uppercase;letter-spacing:.05em}
-.t-ava{width:28px;height:28px;border:3px solid var(--ink);border-radius:7px;display:grid;place-items:center;font-weight:700;font-size:.8rem;flex-shrink:0}
+@media(min-width:768px){.btn{font-size:.9rem;padding:10px 20px}}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+@media(hover:hover){.btn:hover{transform:translate(4px,4px);box-shadow:none}}
+.btn-yellow{background:var(--yellow);color:var(--ink)}
+.btn-green{background:var(--green);color:#fff}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-outline:hover{border-color:var(--yellow);color:var(--yellow)}
 
-/* ============================================================
-   MUESTRA GRATIS (fundo creme)
-============================================================ */
-section.block{border-bottom:var(--b-thick);padding:44px 0}
-@media(min-width:768px){section.block{padding:70px 0}}
-.kicker{justify-content:center;margin:0 auto 12px}
-@media(min-width:768px){.kicker{margin-bottom:16px}}
-.sec-title{text-align:center;font-size:clamp(1.6rem,5vw,3.4rem);margin-bottom:8px;line-height:1.1}
-.sec-lead{text-align:center;max-width:620px;margin:0 auto 28px;font-weight:700;font-size:.95rem}
-@media(min-width:768px){.sec-lead{font-size:1.05rem;margin-bottom:42px}}
-
-.video-player-box{max-width:720px;margin:0 auto;border:var(--b-thick);border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden;background:var(--ink)}
-@media(min-width:768px){.video-player-box{border-radius:22px}}
-.video-player-box iframe{width:100%;aspect-ratio:16/9;display:block;border:none}
-.video-player-box .video-placeholder{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;font-family:'Fredoka',sans-serif;font-weight:700}
-.video-placeholder .play-btn{width:72px;height:72px;border:4px solid var(--yellow);border-radius:50%;display:grid;place-items:center;font-size:2rem;cursor:pointer;transition:transform .15s}
-.video-placeholder .play-btn:hover{transform:scale(1.1)}
-.video-placeholder p{font-size:1.1rem;opacity:.9}
-.video-sub{text-align:center;margin-top:16px;font-weight:700;font-size:.95rem;max-width:560px;margin-left:auto;margin-right:auto}
-
-/* ============================================================
-   QUÉ INCLUYE (fundo ciano)
-============================================================ */
-.bg-cyan{background:var(--cyan)}
-.chapters-grid{display:grid;gap:14px;grid-template-columns:1fr}
-@media(min-width:580px){.chapters-grid{grid-template-columns:1fr 1fr}}
-@media(min-width:960px){.chapters-grid{grid-template-columns:repeat(5,1fr);gap:18px}}
-.chapter-card{background:#fff;border:var(--b);border-radius:14px;padding:20px 16px;box-shadow:var(--shadow);text-align:center;transition:transform .18s ease,box-shadow .18s ease}
-@media(min-width:768px){.chapter-card{border-radius:16px;padding:24px 18px}}
-.chapter-card:nth-child(odd){transform:none}
-@media(min-width:768px){
-  .chapter-card:nth-child(odd){transform:rotate(-1.2deg)}
-  .chapter-card:nth-child(even){transform:rotate(1.2deg)}
+/* mobile menu toggle */
+.mob-cats{
+  display:flex;align-items:center;gap:6px;
+  overflow-x:auto;padding:10px 16px;
+  border-bottom:var(--b-thick);border-color:rgba(255,255,255,.15);
+  background:var(--ink);
+  scrollbar-width:none;
 }
-@media(hover:hover){.chapter-card:hover{transform:translateY(-6px) rotate(0deg)!important;box-shadow:var(--shadow-lg)}}
-.chapter-ico{font-size:2rem;margin-bottom:8px}
-@media(min-width:768px){.chapter-ico{font-size:2.4rem;margin-bottom:10px}}
-.chapter-num{font-family:'Ranchers',cursive;font-size:2.4rem;line-height:1;color:var(--coral)}
-@media(min-width:768px){.chapter-num{font-size:3rem}}
-.chapter-name{font-family:'Fredoka',sans-serif;font-size:.9rem;margin-top:4px;font-weight:700}
-@media(min-width:768px){.chapter-name{font-size:1rem}}
-.benefit-strip{text-align:center;margin-top:28px;background:#fff;border:var(--b);border-radius:14px;padding:16px 20px;box-shadow:var(--shadow-sm);max-width:680px;margin-left:auto;margin-right:auto}
-@media(min-width:768px){.benefit-strip{margin-top:36px;padding:20px 28px;border-radius:16px}}
-.benefit-strip p{font-weight:700;font-size:.95rem}
-@media(min-width:768px){.benefit-strip p{font-size:1.05rem}}
+.mob-cats::-webkit-scrollbar{display:none}
+@media(min-width:768px){.mob-cats{display:none}}
+.mob-cats .cat-btn{font-size:.75rem;padding:5px 10px;white-space:nowrap}
 
 /* ============================================================
-   CÓMO FUNCIONA (fundo amarelo)
-============================================================ */
-.bg-yellow{background:var(--yellow)}
-.steps{display:grid;gap:18px;grid-template-columns:1fr}
-@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr);gap:24px}}
-.step{position:relative;background:#fff;border:var(--b);border-radius:14px;padding:28px 18px 20px;box-shadow:6px 6px 0 rgba(26,26,34,.5);overflow:hidden}
-@media(min-width:768px){.step{border-radius:16px;padding:30px 24px;box-shadow:9px 9px 0 rgba(26,26,34,.5)}}
-.step .num{position:absolute;right:6px;bottom:-22px;font-family:'Ranchers',cursive;font-size:6rem;color:var(--ink);opacity:.07;line-height:1}
-.step .pill{position:absolute;top:-12px;left:14px;background:var(--coral);color:#fff;border:var(--b);border-radius:7px;padding:3px 10px;transform:rotate(-3deg);font-family:'Fredoka',sans-serif;font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;box-shadow:var(--shadow-sm)}
-.step h3{font-size:1.2rem;margin:14px 0 7px}
-@media(min-width:768px){.step h3{font-size:1.45rem}}
-.step p{font-size:.9rem;font-weight:600;position:relative;z-index:2}
-
-/* ============================================================
-   BONOS (fundo verde-água)
-============================================================ */
-.bg-mint{background:var(--mint)}
-.bonos-grid{display:grid;gap:16px;grid-template-columns:1fr}
-@media(min-width:600px){.bonos-grid{grid-template-columns:repeat(3,1fr);gap:22px}}
-.bono-card{position:relative;background:#fff;border:var(--b);border-radius:14px;padding:28px 18px 20px;box-shadow:var(--shadow);text-align:center;transition:transform .18s ease,box-shadow .18s ease}
-@media(min-width:768px){.bono-card{border-radius:18px;padding:32px 22px 24px}}
-@media(min-width:768px){
-  .bono-card:nth-child(odd){transform:rotate(-1deg)}
-  .bono-card:nth-child(even){transform:rotate(1deg)}
+   HERO / FEATURED
+============================================================ -->
+.hero{
+  background:var(--ink);
+  border-bottom:var(--b-thick);
+  border-color:var(--yellow);
+  position:relative;
+  overflow:hidden;
+  padding:0;
 }
-@media(hover:hover){.bono-card:hover{transform:translateY(-8px) rotate(0deg)!important;box-shadow:var(--shadow-lg)}}
-.bono-badge{position:absolute;top:-13px;right:14px;background:var(--yellow);color:var(--ink);font-family:'Fredoka',sans-serif;font-weight:700;font-size:.72rem;padding:3px 10px;border:var(--b);border-radius:7px;box-shadow:var(--shadow-sm);text-transform:uppercase;letter-spacing:.04em}
-@media(min-width:768px){.bono-badge{top:-14px;right:16px;font-size:.8rem;padding:4px 12px;border-radius:8px}}
-.bono-ico{width:64px;height:64px;border:var(--b);border-radius:14px;display:grid;place-items:center;font-size:2rem;margin:0 auto 14px;box-shadow:var(--shadow-sm)}
-@media(min-width:768px){.bono-ico{width:74px;height:74px;border-radius:16px;font-size:2.3rem}}
-.bono-title{font-family:'Fredoka',sans-serif;font-size:1.1rem;margin-bottom:8px}
-@media(min-width:768px){.bono-title{font-size:1.3rem}}
-.bono-desc{font-size:.86rem;font-weight:600;color:#444;margin-bottom:14px;line-height:1.5}
-.bono-free{background:var(--yellow);border:var(--b);border-radius:9px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:.9rem;padding:9px;text-transform:uppercase;letter-spacing:.06em;box-shadow:var(--shadow-sm)}
+/* thumbnail area */
+.hero-thumb{
+  width:100%;aspect-ratio:16/9;
+  background:linear-gradient(135deg,#22222e 0%,#2e2e3e 60%,#1a1a2a 100%);
+  position:relative;overflow:hidden;
+  max-height:520px;
+}
+@media(min-width:768px){.hero-thumb{aspect-ratio:auto;height:480px}}
+@media(min-width:1100px){.hero-thumb{height:520px}}
+.hero-thumb img{width:100%;height:100%;object-fit:cover;opacity:.65}
+/* gradient overlay */
+.hero-thumb::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,var(--ink) 0%,rgba(26,26,34,.55) 50%,transparent 100%);
+}
+/* placeholder content */
+.hero-thumb-placeholder{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:12px;
+}
+.hero-thumb-placeholder .big-play{
+  width:72px;height:72px;
+  background:rgba(248,208,8,.15);
+  border:3px solid var(--yellow);border-radius:50%;
+  display:grid;place-items:center;font-size:1.8rem;
+  backdrop-filter:blur(4px);
+}
+@media(min-width:768px){.hero-thumb-placeholder .big-play{width:90px;height:90px;font-size:2.2rem}}
+.hero-thumb-placeholder p{color:rgba(255,255,255,.4);font-size:.8rem;font-family:'Fredoka',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+
+/* info overlay */
+.hero-info{
+  position:absolute;bottom:0;left:0;right:0;z-index:2;
+  padding:20px 16px 24px;
+}
+@media(min-width:768px){.hero-info{padding:32px 36px 36px;max-width:680px}}
+.hero-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.badge{
+  font-family:'Fredoka',sans-serif;font-size:.7rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.07em;
+  padding:3px 9px;border-radius:6px;border:2px solid;
+}
+.badge-yellow{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.badge-coral{background:var(--coral);color:#fff;border-color:var(--coral)}
+.badge-outline{background:transparent;color:rgba(255,255,255,.75);border-color:rgba(255,255,255,.3)}
+.hero h1{
+  font-family:'Ranchers',cursive;font-weight:400;
+  font-size:clamp(1.6rem,5vw,3.2rem);
+  color:#fff;line-height:1;margin-bottom:8px;
+}
+.hero-desc{color:rgba(255,255,255,.75);font-size:clamp(.82rem,1.8vw,1rem);font-weight:600;margin-bottom:16px;line-height:1.5;max-width:520px}
+@media(min-width:768px){.hero-desc{margin-bottom:22px}}
+.hero-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 
 /* ============================================================
-   OFERTA (fundo coral)
+   COUNTER STRIP
 ============================================================ */
-.bg-coral{background:var(--coral)}
-.offer-box{max-width:540px;margin:0 auto;background:var(--ink);border:var(--b-thick);border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden}
-@media(min-width:768px){.offer-box{border-radius:22px}}
-.offer-top{background:var(--ink);color:#fff;padding:18px 20px;text-align:center;border-bottom:var(--b-thick);border-color:rgba(255,255,255,.2)}
-@media(min-width:768px){.offer-top{padding:24px}}
-.offer-top .offer-eyebrow{font-family:'Fredoka',sans-serif;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--yellow);margin-bottom:6px}
-.offer-top h3{color:#fff;font-size:clamp(1.1rem,3vw,1.6rem)}
-.offer-body{padding:20px 16px}
-@media(min-width:480px){.offer-body{padding:24px 20px}}
-@media(min-width:768px){.offer-body{padding:30px 28px}}
-.offer-items{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
-.offer-items li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:2px dashed rgba(255,255,255,.15);padding-bottom:8px;color:#fff;font-weight:700;font-size:.88rem}
-.offer-items li:last-child{border-bottom:none;padding-bottom:0}
-.offer-items li .v{font-family:'Fredoka',sans-serif;white-space:nowrap;color:var(--mint)}
-.price-row{text-align:center;margin:6px 0 18px}
-.old-price{font-weight:800;text-decoration:line-through;opacity:.5;font-size:1rem;color:#fff}
-.now-price{font-family:'Ranchers',cursive;font-size:clamp(3rem,8vw,4.2rem);color:var(--yellow);line-height:1}
-.now-price small{font-size:1.2rem;font-family:'Fredoka',sans-serif}
-.payment-note{color:rgba(255,255,255,.7);font-size:.82rem;font-weight:700;text-align:center;margin-bottom:16px}
-.offer-body .btn{width:100%;justify-content:center;font-size:1.05rem;padding:16px}
-@media(min-width:768px){.offer-body .btn{font-size:1.2rem;padding:18px}}
-.guarantee{display:flex;gap:10px;align-items:flex-start;margin-top:14px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.2);border-radius:10px;padding:12px;font-size:.83rem;font-weight:700;color:#fff}
-.guarantee .g-ico{font-size:1.5rem;flex-shrink:0}
+.counter-strip{
+  background:var(--yellow);
+  border-bottom:var(--b-thick);
+  padding:14px 0;
+}
+.counters{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap}
+.counter-item{
+  display:flex;align-items:center;gap:8px;
+  padding:6px 20px;
+  border-right:var(--b);
+}
+.counter-item:last-child{border-right:none}
+@media(max-width:480px){.counter-item{padding:6px 12px}}
+.counter-item .n{font-family:'Ranchers',cursive;font-size:1.5rem;line-height:1}
+@media(min-width:768px){.counter-item .n{font-size:1.9rem}}
+.counter-item .l{font-family:'Fredoka',sans-serif;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1.2}
+@media(min-width:768px){.counter-item .l{font-size:.85rem}}
 
 /* ============================================================
-   QUIÉN LO CREÓ (fundo creme)
+   SECTION ROWS
 ============================================================ */
-.creator-box{max-width:700px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
-@media(min-width:640px){.creator-box{flex-direction:row;text-align:left;gap:32px}}
-.creator-avatar{width:110px;height:110px;flex-shrink:0;border:var(--b-thick);border-radius:50%;box-shadow:var(--shadow-lg);background:var(--mint);display:grid;place-items:center;font-size:3rem;overflow:hidden}
-@media(min-width:640px){.creator-avatar{width:130px;height:130px}}
-.creator-avatar img{width:100%;height:100%;object-fit:cover;display:block}
-.creator-info .credential{display:inline-block;background:var(--yellow);border:var(--b);border-radius:7px;padding:3px 10px;font-family:'Fredoka',sans-serif;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;box-shadow:var(--shadow-sm);margin-bottom:10px}
-.creator-info h3{font-size:clamp(1.2rem,3vw,1.8rem);margin-bottom:8px}
-.creator-info p{font-size:.93rem;font-weight:600;line-height:1.6}
+.section-row{padding:28px 0 32px;border-bottom:var(--b-thick)}
+@media(min-width:768px){.section-row{padding:40px 0 44px}}
+
+.row-header{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+@media(min-width:768px){.row-header{margin-bottom:22px;gap:14px}}
+
+.cat-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  font-family:'Fredoka',sans-serif;font-weight:700;font-size:.8rem;
+  text-transform:uppercase;letter-spacing:.07em;
+  padding:5px 12px;border:var(--b);border-radius:8px;
+  box-shadow:var(--sh-sm);flex-shrink:0;
+}
+@media(min-width:768px){.cat-tag{font-size:.9rem;padding:6px 14px}}
+
+.row-title{font-size:clamp(1.15rem,3vw,1.8rem);line-height:1}
+.row-count{
+  margin-left:auto;font-family:'Fredoka',sans-serif;font-weight:600;
+  font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;opacity:.55;white-space:nowrap;
+}
+
+/* horizontal scroll rail */
+.ep-rail{
+  display:flex;gap:12px;
+  overflow-x:auto;padding-bottom:8px;
+  scrollbar-width:thin;scrollbar-color:var(--ink) transparent;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  cursor:grab;
+}
+.ep-rail:active{cursor:grabbing}
+.ep-rail::-webkit-scrollbar{height:4px}
+.ep-rail::-webkit-scrollbar-track{background:transparent}
+.ep-rail::-webkit-scrollbar-thumb{background:var(--ink);border-radius:4px}
+@media(min-width:768px){.ep-rail{gap:16px;padding-bottom:12px}}
 
 /* ============================================================
-   FAQ (fundo creme)
+   EPISODE CARD
 ============================================================ */
-.faq-list{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
-@media(min-width:768px){.faq-list{gap:14px}}
-.faq{background:#fff;border:var(--b);border-radius:12px;box-shadow:var(--shadow-sm);overflow:hidden;transition:box-shadow .18s ease}
-@media(min-width:768px){.faq{border-radius:14px}}
-@media(hover:hover){.faq:hover{box-shadow:var(--shadow)}}
-.faq summary{cursor:pointer;list-style:none;padding:14px 15px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:.95rem;display:flex;justify-content:space-between;gap:10px;align-items:center}
-@media(min-width:768px){.faq summary{padding:18px 20px;font-size:1.05rem}}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary .pm{font-family:'Ranchers',cursive;font-size:1.4rem;transition:transform .2s;flex-shrink:0}
-.faq[open] summary .pm{transform:rotate(45deg)}
-.faq .ans{padding:0 15px 15px;font-weight:600;font-size:.88rem}
-@media(min-width:768px){.faq .ans{padding:0 20px 20px;font-size:.96rem}}
+.ep-card{
+  flex-shrink:0;
+  width:220px;
+  border:var(--b);border-radius:14px;
+  background:#fff;box-shadow:var(--sh);
+  overflow:hidden;
+  scroll-snap-align:start;
+  transition:transform .18s ease,box-shadow .18s ease;
+  position:relative;
+}
+@media(min-width:480px){.ep-card{width:240px}}
+@media(min-width:768px){.ep-card{width:260px;border-radius:16px}}
+@media(hover:hover){.ep-card:hover{transform:translateY(-6px);box-shadow:var(--sh-lg)}}
+@media(hover:hover){.ep-card:hover .ep-overlay{opacity:1}}
+
+/* thumbnail */
+.ep-thumb{
+  width:100%;aspect-ratio:16/9;
+  position:relative;overflow:hidden;
+}
+.ep-thumb img{width:100%;height:100%;object-fit:cover}
+.ep-thumb-placeholder{
+  width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:2.2rem;
+}
+/* play overlay on hover */
+.ep-overlay{
+  position:absolute;inset:0;
+  background:rgba(26,26,34,.45);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;transition:opacity .18s;
+}
+.ep-overlay .play-circle{
+  width:46px;height:46px;
+  background:var(--yellow);border:var(--b);border-radius:50%;
+  display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:var(--sh-sm);
+}
+/* episode number badge */
+.ep-num{
+  position:absolute;top:8px;left:8px;
+  font-family:'Fredoka',sans-serif;font-weight:700;font-size:.7rem;
+  text-transform:uppercase;letter-spacing:.05em;
+  background:#fff;border:var(--b);border-radius:6px;
+  padding:2px 7px;box-shadow:var(--sh-sm);
+}
+/* duration badge */
+.ep-dur{
+  position:absolute;bottom:7px;right:8px;
+  font-family:'Fredoka',sans-serif;font-weight:700;font-size:.68rem;
+  background:rgba(26,26,34,.8);color:#fff;border-radius:5px;
+  padding:2px 6px;
+}
+
+/* card body */
+.ep-body{padding:12px 12px 14px}
+@media(min-width:768px){.ep-body{padding:14px 14px 16px}}
+.ep-title{font-size:.92rem;font-weight:700;line-height:1.3;margin-bottom:8px}
+@media(min-width:768px){.ep-title{font-size:1rem}}
+.ep-footer{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.ep-age{font-size:.72rem;font-family:'Fredoka',sans-serif;font-weight:600;opacity:.5;text-transform:uppercase;letter-spacing:.05em}
+.ep-play-btn{
+  display:inline-flex;align-items:center;gap:4px;
+  font-family:'Fredoka',sans-serif;font-weight:700;font-size:.72rem;
+  text-transform:uppercase;letter-spacing:.04em;
+  padding:5px 10px;border:var(--b);border-radius:7px;
+  background:var(--ink);color:#fff;box-shadow:var(--sh-sm);
+  cursor:pointer;transition:transform .12s,box-shadow .12s;flex-shrink:0;
+}
+.ep-play-btn:active{transform:translate(3px,3px);box-shadow:none}
+@media(hover:hover){.ep-play-btn:hover{transform:translate(3px,3px);box-shadow:none}}
 
 /* ============================================================
-   FOOTER (fundo charcoal)
+   COLOR THEMES PER CATEGORY
 ============================================================ */
-footer{background:#1A1A22;color:#b8c4c0;padding:32px 0 22px;font-size:.8rem;font-weight:600}
-@media(min-width:768px){footer{padding:48px 0 30px;font-size:.85rem}}
-.foot-top{display:flex;flex-direction:column;gap:18px}
-@media(min-width:600px){.foot-top{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}}
-.foot-logo{color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.15rem;display:flex;align-items:center;gap:8px}
-@media(min-width:768px){.foot-logo{font-size:1.3rem;gap:10px}}
-.foot-logo .mark{width:34px;height:34px;background:var(--yellow);border:2px solid rgba(255,255,255,.2);border-radius:8px;display:grid;place-items:center;font-size:1.1rem;flex-shrink:0}
-.foot-links{display:flex;flex-wrap:wrap;gap:10px 16px}
-@media(min-width:768px){.foot-links{gap:18px}}
-.foot-links a{color:#b8c4c0;text-decoration:underline;text-underline-offset:3px}
+.theme-coral .ep-thumb-placeholder{background:#FEE2DE}
+.theme-coral .cat-tag{background:var(--coral);color:#fff;border-color:var(--coral)}
+.theme-coral .ep-num{border-color:var(--coral);color:var(--coral)}
+
+.theme-cyan .ep-thumb-placeholder{background:#D6F2F4}
+.theme-cyan .cat-tag{background:var(--cyan);color:var(--ink);border-color:var(--cyan)}
+.theme-cyan .ep-num{border-color:var(--cyan);color:var(--ink)}
+
+.theme-yellow .ep-thumb-placeholder{background:#FDF5C0}
+.theme-yellow .cat-tag{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.theme-yellow .ep-num{border-color:var(--ink)}
+
+.theme-mint .ep-thumb-placeholder{background:#D2F5E8}
+.theme-mint .cat-tag{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.theme-mint .ep-num{border-color:var(--mint);color:var(--ink)}
+
+.theme-green .ep-thumb-placeholder{background:#DDF0D4}
+.theme-green .cat-tag{background:var(--green);color:#fff;border-color:var(--green)}
+.theme-green .ep-num{border-color:var(--green);color:var(--green)}
+
+/* ============================================================
+   FOOTER
+============================================================ */
+footer{
+  background:var(--ink);
+  border-top:var(--b-thick);border-color:var(--yellow);
+  padding:28px 0 20px;
+}
+@media(min-width:768px){footer{padding:40px 0 28px}}
+.foot-inner{display:flex;flex-direction:column;gap:16px}
+@media(min-width:600px){.foot-inner{flex-direction:row;justify-content:space-between;align-items:flex-start;gap:24px}}
+.foot-logo{display:flex;align-items:center;gap:8px;color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem}
+.foot-logo .mark{width:30px;height:30px;background:var(--yellow);border:2px solid rgba(255,255,255,.2);border-radius:7px;display:grid;place-items:center;font-size:.9rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 14px}
+.foot-links a{font-size:.78rem;font-weight:600;color:rgba(255,255,255,.5);text-decoration:underline;text-underline-offset:3px}
 .foot-links a:hover{color:var(--yellow)}
-.disclaimer{margin-top:20px;padding-top:16px;border-top:2px solid rgba(255,255,255,.12);font-size:.72rem;opacity:.75;line-height:1.7}
-@media(min-width:768px){.disclaimer{margin-top:26px;padding-top:22px;font-size:.78rem}}
-
-/* ============================================================
-   REVEAL ANIMATIONS
-============================================================ */
-.reveal,.reveal-l,.reveal-r,.reveal-s{opacity:0;transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
-.reveal{transform:translateY(28px)}
-.reveal-l{transform:translateX(-28px)}
-.reveal-r{transform:translateX(28px)}
-@media(min-width:768px){.reveal-l{transform:translateX(-48px)}.reveal-r{transform:translateX(48px)}}
-.reveal-s{transform:scale(.92)}
-.reveal.in,.reveal-l.in,.reveal-r.in,.reveal-s.in{opacity:1;transform:none}
-.reveal-stagger>*{opacity:0;transform:translateY(22px);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
-.reveal-stagger.in>*:nth-child(1){transition-delay:.05s}
-.reveal-stagger.in>*:nth-child(2){transition-delay:.15s}
-.reveal-stagger.in>*:nth-child(3){transition-delay:.25s}
-.reveal-stagger.in>*:nth-child(4){transition-delay:.35s}
-.reveal-stagger.in>*:nth-child(5){transition-delay:.45s}
-.reveal-stagger.in>*{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-  .reveal,.reveal-l,.reveal-r,.reveal-s,.reveal-stagger>*{opacity:1;transform:none;transition:none}
-}
+.disclaimer{margin-top:16px;padding-top:14px;border-top:2px solid rgba(255,255,255,.1);font-size:.7rem;color:rgba(255,255,255,.4);line-height:1.7}
 </style>
 </head>
 <body>
@@ -385,332 +379,396 @@ footer{background:#1A1A22;color:#b8c4c0;padding:32px 0 22px;font-size:.8rem;font
 ============================================================ -->
 <header>
   <div class="wrap nav">
-    <a href="#top" class="logo">
+    <a href="#" class="logo">
       <span class="mark">▶</span>
-      <span style="display:flex;flex-direction:column;line-height:1.1">
-        Dibujos<span style="color:var(--coral)">TEA</span><span style="font-size:.52rem;letter-spacing:.16em;text-transform:uppercase;opacity:.55;font-family:'Nunito',sans-serif;font-weight:700">Pack educativo</span>
-      </span>
+      <span class="logo-text">Dibujos<span>TEA</span></span>
     </a>
+    <nav class="cat-nav">
+      <button class="cat-btn active" onclick="scrollTo('emociones')">Emociones</button>
+      <button class="cat-btn" onclick="scrollTo('lenguaje')">Lenguaje</button>
+      <button class="cat-btn" onclick="scrollTo('rutinas')">Rutinas</button>
+      <button class="cat-btn" onclick="scrollTo('social')">Habilidades sociales</button>
+      <button class="cat-btn" onclick="scrollTo('numeros')">Números</button>
+    </nav>
     <div class="nav-right">
-      <a href="#oferta" class="btn green js-checkout">Quiero el pack →</a>
+      <a href="#acceder" class="btn btn-outline" style="display:none" id="btn-login">Acceder</a>
+      <a href="#acceder" class="btn btn-yellow">Empezar →</a>
     </div>
   </div>
 </header>
 
+<!-- mobile category pills -->
+<div class="mob-cats">
+  <button class="cat-btn active">Emociones</button>
+  <button class="cat-btn">Lenguaje</button>
+  <button class="cat-btn">Rutinas</button>
+  <button class="cat-btn">Social</button>
+  <button class="cat-btn">Números</button>
+</div>
+
 <!-- ============================================================
-     1. HERO (fundo creme)
+     HERO — EPISODIO DESTACADO
 ============================================================ -->
-<section class="hero" id="top">
-  <!-- doodles decorativos -->
-  <svg class="shape s1 rot-l" width="60" height="60" viewBox="0 0 60 60"><path d="M30 4l6 16 17 1-13 11 4 17-14-9-14 9 4-17-13-11 17-1z" fill="#F8D008" stroke="#1A1A22" stroke-width="4" stroke-linejoin="round"/></svg>
-  <svg class="shape s2 rot-r" width="66" height="54" viewBox="0 0 66 54"><path d="M33 50C15 38 4 30 4 18 4 9 11 4 18 4c6 0 10 3 15 9 5-6 9-9 15-9 7 0 14 5 14 14 0 12-12 20-29 32z" fill="#F86858" stroke="#1A1A22" stroke-width="4" stroke-linejoin="round"/></svg>
-  <svg class="shape s3 rot-r" width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="13" fill="#68C8A8" stroke="#1A1A22" stroke-width="4"/><g stroke="#1A1A22" stroke-width="4" stroke-linecap="round"><path d="M30 4v7M30 49v7M4 30h7M49 30h7M11 11l5 5M44 44l5 5M49 11l-5 5M16 44l-5 5"/></g></svg>
-  <svg class="shape s4 rot-l" width="70" height="46" viewBox="0 0 70 46"><path d="M18 36a13 13 0 1 1 3-25 17 17 0 0 1 32 5 10 10 0 0 1-3 20z" fill="#fff" stroke="#1A1A22" stroke-width="4" stroke-linejoin="round"/></svg>
-
-  <div class="wrap">
-    <span class="sticker rot-r">▶ HECHO POR Y PARA FAMILIAS</span>
-    <h1 class="display">
-      50 dibujos animados educativos<br>
-      para tu peque con TEA —<br>
-      <span class="hl">para ver, aprender y disfrutar — hoy mismo</span>
-    </h1>
-    <p class="sub">Contenido en vídeo pensado para acompañar el aprendizaje de niños con TEA: emociones, lenguaje y rutinas, sin estímulos abrumadores.</p>
-
-    <!-- mockup tablet/TV -->
-    <div class="hero-media">
-      <!-- Substituir por imagem real: <img src="img/mockup.webp" alt="Frame de muestra del vídeo"> -->
-      <div class="placeholder">
-        <div class="play-ico">▶</div>
-        <span>Vista previa del contenido</span>
-        <span style="font-size:.8rem;opacity:.6;font-family:'Nunito',sans-serif">[FRAME DE MUESTRA DEL VÍDEO]</span>
-      </div>
+<section class="hero">
+  <div class="hero-thumb">
+    <!-- sustituir por: <img src="img/hero.webp" alt="Episodio destacado" fetchpriority="high"> -->
+    <div class="hero-thumb-placeholder">
+      <div class="big-play">▶</div>
+      <p>Thumbnail del episodio destacado</p>
     </div>
-
-    <a href="#muestra" class="btn yellow">QUIERO VER UNA MUESTRA ↓</a>
-    <p class="micro" style="margin-top:10px">Sin compromiso · Episodio completo gratis</p>
+  </div>
+  <div class="hero-info">
+    <div class="hero-badges">
+      <span class="badge badge-yellow">▶ Episodio destacado</span>
+      <span class="badge badge-coral">Emociones</span>
+      <span class="badge badge-outline">Ep. 01</span>
+    </div>
+    <h1>[TÍTULO DEL EPISODIO DESTACADO]</h1>
+    <p class="hero-desc">Descripción breve del episodio — qué aprende el peque y cómo está pensado para que lo disfrute sin sobreestimulación.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn btn-yellow">▶ &nbsp;Ver ahora</a>
+      <a href="#contenido" class="btn btn-outline">Ver todos los episodios</a>
+    </div>
   </div>
 </section>
 
 <!-- ============================================================
-     2. PROVA SOCIAL (fundo verde-água)
+     COUNTER STRIP
 ============================================================ -->
-<div class="proofbar" id="opiniones">
+<div class="counter-strip">
   <div class="wrap">
-    <div class="proof-header">
-      <span class="sticker rot-l" style="margin-bottom:14px">★ OPINIONES REALES</span>
-      <h2 class="reveal">Lo que dicen las familias</h2>
-    </div>
-    <div class="proof-grid reveal-stagger">
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"[TESTIMONIO 1 — experiencia real de la familia con el contenido]"</p>
-        <div class="t-name"><span class="t-ava" style="background:var(--yellow)">[I]</span>[NOMBRE INICIAL] — madre/padre</div>
+    <div class="counters">
+      <div class="counter-item">
+        <span class="n">50</span>
+        <span class="l">Episodios</span>
       </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"[TESTIMONIO 2 — experiencia real de la familia con el contenido]"</p>
-        <div class="t-name"><span class="t-ava" style="background:var(--coral);color:#fff">[I]</span>[NOMBRE INICIAL] — madre/padre</div>
+      <div class="counter-item">
+        <span class="n">5</span>
+        <span class="l">Categorías</span>
       </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"[TESTIMONIO 3 — experiencia real de la familia con el contenido]"</p>
-        <div class="t-name"><span class="t-ava" style="background:var(--cyan)">[I]</span>[NOMBRE INICIAL] — madre/padre</div>
+      <div class="counter-item">
+        <span class="n">3–10</span>
+        <span class="l">Años</span>
       </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-text">"[TESTIMONIO 4 — experiencia real de la familia con el contenido]"</p>
-        <div class="t-name"><span class="t-ava" style="background:var(--green);color:#fff">[I]</span>[NOMBRE INICIAL] — madre/padre</div>
+      <div class="counter-item">
+        <span class="n">📱</span>
+        <span class="l">Cualquier<br>dispositivo</span>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ============================================================
-     3. MUESTRA GRATIS (fundo creme)
+     CONTENIDO — FILAS POR CATEGORÍA
 ============================================================ -->
-<section class="block" id="muestra">
+<div id="contenido">
+
+<!-- ——— EMOCIONES ——— -->
+<section class="section-row theme-coral" id="emociones">
   <div class="wrap">
-    <span class="sticker kicker rot-r">🎬 MÍRALO ANTES DE DECIDIR</span>
-    <h2 class="sec-title reveal">Ve un episodio completo gratis</h2>
-    <p class="sec-lead">Así de claro, calmado y sin distracciones es cada uno de los 50 capítulos.</p>
-
-    <div class="video-player-box reveal-s">
-      <!-- Sustituir por el iframe real cuando tengas la URL -->
-      <!-- <iframe src="URL_DEL_VIDEO_DE_MUESTRA" allowfullscreen loading="lazy"></iframe> -->
-      <div class="video-placeholder">
-        <div class="play-btn">▶</div>
-        <p>[URL DEL VÍDEO DE MUESTRA]</p>
-        <p style="font-size:.85rem;opacity:.6;font-family:'Nunito',sans-serif">Sustituir por iframe de YouTube / Vimeo</p>
-      </div>
+    <div class="row-header">
+      <span class="cat-tag">💛 Emociones y autorregulación</span>
+      <span class="row-count">12 episodios</span>
     </div>
+    <div class="ep-rail">
 
-    <p class="video-sub" style="margin-top:22px">Capítulos cortos, lenguaje sencillo, ritmo pausado — pensados para no sobreestimular.</p>
-    <div style="text-align:center;margin-top:22px">
-      <a href="#oferta" class="btn coral js-checkout">Quiero los 50 capítulos →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     4. QUÉ INCLUYE (fundo ciano)
-============================================================ -->
-<section class="block bg-cyan" id="que-incluye">
-  <div class="wrap">
-    <span class="sticker kicker rot-l">📦 TODO LO QUE TE LLEVAS</span>
-    <h2 class="sec-title reveal">50 capítulos organizados por temas</h2>
-    <p class="sec-lead">Cada área trabaja un aspecto clave del desarrollo de tu peque, con vídeos breves y lenguaje adaptado.</p>
-
-    <div class="chapters-grid reveal-stagger">
-      <div class="chapter-card">
-        <div class="chapter-ico">💛</div>
-        <div class="chapter-num">12</div>
-        <div class="chapter-name">Emociones y autorregulación</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-ico">🗣️</div>
-        <div class="chapter-num">12</div>
-        <div class="chapter-name">Lenguaje y vocabulario</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-ico">🏡</div>
-        <div class="chapter-num">10</div>
-        <div class="chapter-name">Rutinas diarias</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-ico">🤝</div>
-        <div class="chapter-num">8</div>
-        <div class="chapter-name">Habilidades sociales</div>
-      </div>
-      <div class="chapter-card">
-        <div class="chapter-ico">🔢</div>
-        <div class="chapter-num">8</div>
-        <div class="chapter-name">Números, formas y colores</div>
-      </div>
-    </div>
-
-    <div class="benefit-strip reveal">
-      <p>✦ Capítulos cortos, lenguaje sencillo y ritmo pausado — pensados para no sobreestimular.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     5. CÓMO FUNCIONA (fundo amarelo)
-============================================================ -->
-<section class="block bg-yellow" id="como-funciona">
-  <div class="wrap">
-    <span class="sticker kicker rot-r">⚙ CÓMO FUNCIONA</span>
-    <h2 class="sec-title reveal">En 3 pasos sencillos</h2>
-    <p class="sec-lead">En menos de 5 minutos tienes acceso a los 50 capítulos. Sin complicaciones.</p>
-
-    <div class="steps reveal-stagger">
-      <div class="step">
-        <div class="pill">Paso 1</div>
-        <div class="num">1</div>
-        <h3>Compra</h3>
-        <p>Pago único y acceso inmediato. Sin suscripciones, sin sorpresas.</p>
-      </div>
-      <div class="step">
-        <div class="pill">Paso 2</div>
-        <div class="num">2</div>
-        <h3>Accede</h3>
-        <p>Recibes el enlace de acceso en tu correo al instante. <strong>[PLATAFORMA / URL DE ACCESO]</strong></p>
-      </div>
-      <div class="step">
-        <div class="pill">Paso 3</div>
-        <div class="num">3</div>
-        <h3>Mira y aprende</h3>
-        <p>Desde el móvil, la tablet o la tele. Cuando quieras y cuantas veces necesites.</p>
-      </div>
-    </div>
-
-    <p style="text-align:center;margin-top:20px;font-size:.85rem;font-weight:700;opacity:.75">[MODELO DE ENTREGA: streaming online / descarga directa — define este detalle]</p>
-  </div>
-</section>
-
-<!-- ============================================================
-     6. BONOS (fundo verde-água)
-============================================================ -->
-<section class="block bg-mint" id="bonos">
-  <div class="wrap">
-    <span class="sticker kicker rot-l">🎁 BONOS GRATIS</span>
-    <h2 class="sec-title reveal">Con tu pack, gratis</h2>
-    <p class="sec-lead">Tres recursos extra para sacarle el máximo partido a los vídeos desde el primer día.</p>
-
-    <div class="bonos-grid reveal-stagger">
-      <div class="bono-card">
-        <div class="bono-badge">GRATIS</div>
-        <div class="bono-ico" style="background:var(--yellow)">📖</div>
-        <div class="bono-title">Guía para padres</div>
-        <p class="bono-desc">Cómo acompañar la visualización de cada capítulo para potenciar el aprendizaje de tu peque.</p>
-        <div class="bono-free">GRATIS — incluido</div>
-      </div>
-      <div class="bono-card">
-        <div class="bono-badge">GRATIS</div>
-        <div class="bono-ico" style="background:var(--coral)">🖨️</div>
-        <div class="bono-title">Fichas para imprimir</div>
-        <p class="bono-desc">Actividades complementarias de cada tema para reforzar lo aprendido en los vídeos.</p>
-        <div class="bono-free">GRATIS — incluido</div>
-      </div>
-      <div class="bono-card">
-        <div class="bono-badge">GRATIS</div>
-        <div class="bono-ico" style="background:var(--cyan)">📋</div>
-        <div class="bono-title">Lista por objetivos</div>
-        <p class="bono-desc">Lista de capítulos organizada por objetivo de aprendizaje para que siempre sepas qué poner.</p>
-        <div class="bono-free">GRATIS — incluido</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     7. OFERTA (fundo coral)
-============================================================ -->
-<section class="block bg-coral" id="oferta">
-  <div class="wrap">
-    <span class="sticker kicker rot-r" style="background:#fff">🔥 OFERTA POR TIEMPO LIMITADO</span>
-    <h2 class="sec-title reveal" style="color:#fff">Consigue el pack completo hoy</h2>
-
-    <div class="offer-box reveal-s">
-      <div class="offer-top">
-        <div class="offer-eyebrow">Lo que incluye</div>
-        <h3>Pack 50 capítulos + 3 bonos</h3>
-      </div>
-      <div class="offer-body">
-        <ul class="offer-items">
-          <li><span>▶ 50 capítulos en vídeo</span><span class="v">incluido</span></li>
-          <li><span>📖 Guía para padres</span><span class="v" style="color:var(--yellow)">GRATIS</span></li>
-          <li><span>🖨️ Fichas para imprimir</span><span class="v" style="color:var(--yellow)">GRATIS</span></li>
-          <li><span>📋 Lista por objetivos</span><span class="v" style="color:var(--yellow)">GRATIS</span></li>
-        </ul>
-        <div class="price-row">
-          <div class="old-price">Valor real: <strong>[PRECIO ANCLA]€</strong></div>
-          <div class="now-price"><small>solo </small>[PRECIO]€</div>
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😊</div>
+          <span class="ep-num">Ep. 01</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
         </div>
-        <p class="payment-note">Pago único · Sin suscripciones · Acceso inmediato</p>
-        <a href="#" class="btn green js-checkout">QUIERO MI PACK AHORA <span class="arrow">→</span></a>
-        <div class="guarantee">
-          <span class="g-ico">🛡️</span>
-          <span>Garantía de 7 días — Si no es para ti, te devolvemos el 100%. Sin preguntas.</span>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 01]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- ============================================================
-     8. QUIÉN LO CREÓ (fundo creme)
-============================================================ -->
-<section class="block" id="creadora">
-  <div class="wrap">
-    <span class="sticker kicker rot-l">👋 CONOCE A LA CREADORA</span>
-    <h2 class="sec-title reveal">¿Quién hay detrás?</h2>
-
-    <div class="creator-box reveal">
-      <div class="creator-avatar">
-        <!-- Substituir por foto real: <img src="img/creadora.webp" alt="[NOMBRE]"> -->
-        👩
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😢</div>
+          <span class="ep-num">Ep. 02</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 02]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
       </div>
-      <div class="creator-info">
-        <div class="credential">[CREDENCIAL] · Especialista en TEA</div>
-        <h3>[NOMBRE]</h3>
-        <p>[BIO BREVE — por qué creó este contenido, qué la llevó a desarrollar estos vídeos educativos para familias con TEA. Solo información real y verificable.]</p>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😠</div>
+          <span class="ep-num">Ep. 03</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 03]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
       </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😨</div>
+          <span class="ep-num">Ep. 04</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 04]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">🤩</div>
+          <span class="ep-num">Ep. 05</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 05]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😌</div>
+          <span class="ep-num">Ep. 06</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 06]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">🫂</div>
+          <span class="ep-num">Ep. 07</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 07]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">💆</div>
+          <span class="ep-num">Ep. 08</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 08]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">🥰</div>
+          <span class="ep-num">Ep. 09</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 09]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😤</div>
+          <span class="ep-num">Ep. 10</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 10]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">😓</div>
+          <span class="ep-num">Ep. 11</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 11]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ep-card">
+        <div class="ep-thumb">
+          <div class="ep-thumb-placeholder">🌟</div>
+          <span class="ep-num">Ep. 12</span>
+          <span class="ep-dur">— min</span>
+          <div class="ep-overlay"><div class="play-circle">▶</div></div>
+        </div>
+        <div class="ep-body">
+          <div class="ep-title">[Título del episodio 12]</div>
+          <div class="ep-footer">
+            <span class="ep-age">3–10 años</span>
+            <button class="ep-play-btn">▶ Ver</button>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- ============================================================
-     9. FAQ (fundo creme)
-============================================================ -->
-<section class="block" id="faq" style="border-bottom:none">
+<!-- ——— LENGUAJE ——— -->
+<section class="section-row theme-cyan" id="lenguaje">
   <div class="wrap">
-    <span class="sticker kicker rot-r">❓ PREGUNTAS FRECUENTES</span>
-    <h2 class="sec-title reveal">Resolvemos tus dudas</h2>
-    <p class="sec-lead">Todo lo que necesitas saber antes de decidir.</p>
-
-    <div class="faq-list reveal-stagger">
-      <details class="faq">
-        <summary>¿Es contenido en vídeo o material físico? <span class="pm">+</span></summary>
-        <div class="ans">Es contenido digital en vídeo. No recibes nada físico: accedes a los 50 capítulos de forma online desde cualquier dispositivo con conexión a internet.</div>
-      </details>
-      <details class="faq">
-        <summary>¿Cómo accedo después de comprar? <span class="pm">+</span></summary>
-        <div class="ans">Recibes un correo con el enlace de acceso en cuestión de minutos tras la compra. [COMPLETAR CON EL MÉTODO EXACTO: plataforma, área de miembros, etc.]</div>
-      </details>
-      <details class="faq">
-        <summary>¿Funciona en tablet y televisión? <span class="pm">+</span></summary>
-        <div class="ans">Sí. Puedes ver los vídeos desde el móvil, la tablet, el ordenador o la televisión (mediante Chromecast, AirPlay o el navegador de tu Smart TV). Solo necesitas conexión a internet.</div>
-      </details>
-      <details class="faq">
-        <summary>¿Para qué edades es el contenido? <span class="pm">+</span></summary>
-        <div class="ans">Los capítulos están pensados especialmente para niños de 3 a 10 años con TEA, aunque cada familia debe valorar si se adapta al nivel y ritmo de su peque.</div>
-      </details>
-      <details class="faq">
-        <summary>¿Necesito internet para verlos? <span class="pm">+</span></summary>
-        <div class="ans">[COMPLETAR SEGÚN MODELO DE ENTREGA: Si es streaming, sí necesitas conexión. Si ofreces descarga, indica cómo descargar.]</div>
-      </details>
-      <details class="faq">
-        <summary>¿Y si no me convence? <span class="pm">+</span></summary>
-        <div class="ans">Tienes 7 días de garantía total. Si no es lo que esperabas, escríbenos y te devolvemos el 100% sin preguntas.</div>
-      </details>
+    <div class="row-header">
+      <span class="cat-tag">🗣️ Lenguaje y vocabulario</span>
+      <span class="row-count">12 episodios</span>
     </div>
-
-    <div style="text-align:center;margin-top:36px">
-      <a href="#oferta" class="btn green js-checkout">Quiero el pack ahora →</a>
+    <div class="ep-rail">
+      <!-- Episodios 13–24 -->
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🔤</div><span class="ep-num">Ep. 13</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 13]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">📖</div><span class="ep-num">Ep. 14</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 14]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">💬</div><span class="ep-num">Ep. 15</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 15]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🎤</div><span class="ep-num">Ep. 16</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 16]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">👂</div><span class="ep-num">Ep. 17</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 17]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🍎</div><span class="ep-num">Ep. 18</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 18]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🐶</div><span class="ep-num">Ep. 19</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 19]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🏠</div><span class="ep-num">Ep. 20</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 20]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🎒</div><span class="ep-num">Ep. 21</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 21]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🌈</div><span class="ep-num">Ep. 22</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 22]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🚗</div><span class="ep-num">Ep. 23</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 23]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">⭐</div><span class="ep-num">Ep. 24</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 24]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
     </div>
   </div>
 </section>
 
+<!-- ——— RUTINAS ——— -->
+<section class="section-row theme-yellow" id="rutinas">
+  <div class="wrap">
+    <div class="row-header">
+      <span class="cat-tag">🏡 Rutinas diarias</span>
+      <span class="row-count">10 episodios</span>
+    </div>
+    <div class="ep-rail">
+      <!-- Episodios 25–34 -->
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🌅</div><span class="ep-num">Ep. 25</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 25]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🪥</div><span class="ep-num">Ep. 26</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 26]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🍽️</div><span class="ep-num">Ep. 27</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 27]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🎒</div><span class="ep-num">Ep. 28</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 28]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🏫</div><span class="ep-num">Ep. 29</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 29]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🧼</div><span class="ep-num">Ep. 30</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 30]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🧸</div><span class="ep-num">Ep. 31</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 31]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🌙</div><span class="ep-num">Ep. 32</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 32]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">😴</div><span class="ep-num">Ep. 33</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 33]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">📅</div><span class="ep-num">Ep. 34</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 34]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ——— HABILIDADES SOCIALES ——— -->
+<section class="section-row theme-mint" id="social">
+  <div class="wrap">
+    <div class="row-header">
+      <span class="cat-tag">🤝 Habilidades sociales</span>
+      <span class="row-count">8 episodios</span>
+    </div>
+    <div class="ep-rail">
+      <!-- Episodios 35–42 -->
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">👋</div><span class="ep-num">Ep. 35</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 35]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">👫</div><span class="ep-num">Ep. 36</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 36]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🙏</div><span class="ep-num">Ep. 37</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 37]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🎮</div><span class="ep-num">Ep. 38</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 38]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🏟️</div><span class="ep-num">Ep. 39</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 39]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🗣️</div><span class="ep-num">Ep. 40</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 40]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🤗</div><span class="ep-num">Ep. 41</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 41]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🌍</div><span class="ep-num">Ep. 42</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 42]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ——— NÚMEROS, FORMAS Y COLORES ——— -->
+<section class="section-row theme-green" id="numeros">
+  <div class="wrap">
+    <div class="row-header">
+      <span class="cat-tag">🔢 Números, formas y colores</span>
+      <span class="row-count">8 episodios</span>
+    </div>
+    <div class="ep-rail">
+      <!-- Episodios 43–50 -->
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">1️⃣</div><span class="ep-num">Ep. 43</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 43]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">2️⃣</div><span class="ep-num">Ep. 44</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 44]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🔴</div><span class="ep-num">Ep. 45</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 45]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🔵</div><span class="ep-num">Ep. 46</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 46]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🟡</div><span class="ep-num">Ep. 47</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 47]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🔷</div><span class="ep-num">Ep. 48</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 48]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🔺</div><span class="ep-num">Ep. 49</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 49]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+      <div class="ep-card"><div class="ep-thumb"><div class="ep-thumb-placeholder">🌟</div><span class="ep-num">Ep. 50</span><span class="ep-dur">— min</span><div class="ep-overlay"><div class="play-circle">▶</div></div></div><div class="ep-body"><div class="ep-title">[Título del episodio 50]</div><div class="ep-footer"><span class="ep-age">3–10 años</span><button class="ep-play-btn">▶ Ver</button></div></div></div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /contenido -->
+
 <!-- ============================================================
-     10. FOOTER (fundo charcoal)
+     FOOTER
 ============================================================ -->
 <footer>
   <div class="wrap">
-    <div class="foot-top">
+    <div class="foot-inner">
       <div class="foot-logo">
         <span class="mark">▶</span>
-        [NOMBRE DE LA MARCA] <span style="color:rgba(255,255,255,.45);font-weight:600;font-size:.85rem;margin-left:4px">— Vídeos educativos para familias TEA</span>
+        DibujosTEA
       </div>
       <div class="foot-links">
         <a href="#">Política de Privacidad</a>
@@ -720,38 +778,29 @@ footer{background:#1A1A22;color:#b8c4c0;padding:32px 0 22px;font-size:.8rem;font
       </div>
     </div>
     <p class="disclaimer">
-      Material educativo de apoyo. No sustituye la intervención de profesionales (logopedas, psicólogos, terapeutas especializados en TEA). Si tienes dudas sobre el desarrollo de tu peque, consulta siempre con un profesional.<br>
-      &copy; <span id="yr"></span> [NOMBRE DE LA MARCA]. Todos los derechos reservados.
+      Material educativo de apoyo. No sustituye la intervención de profesionales especializados en TEA.<br>
+      &copy; <span id="yr"></span> DibujosTEA. Todos los derechos reservados.
     </p>
   </div>
 </footer>
 
-<!-- ============================================================
-     SCRIPTS
-============================================================ -->
 <script>
-/* año dinámico */
 document.getElementById('yr').textContent = new Date().getFullYear();
 
-/* reveal on scroll */
-(function(){
-  var els = document.querySelectorAll('.reveal,.reveal-l,.reveal-r,.reveal-s,.reveal-stagger');
-  if(!('IntersectionObserver' in window)){
-    els.forEach(function(e){e.classList.add('in')});
-    return;
-  }
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
-    });
-  },{threshold:.12});
-  els.forEach(function(e){io.observe(e)});
-})();
+/* drag-to-scroll rails */
+document.querySelectorAll('.ep-rail').forEach(function(rail){
+  var down=false,sx=0,sl=0;
+  rail.addEventListener('mousedown',function(e){down=true;sx=e.pageX;sl=rail.scrollLeft;rail.style.userSelect='none'});
+  document.addEventListener('mouseup',function(){down=false;rail.style.userSelect=''});
+  document.addEventListener('mousemove',function(e){if(!down)return;rail.scrollLeft=sl-(e.pageX-sx)});
+});
 
-/* Meta Pixel — InitiateCheckout nos CTAs */
-document.querySelectorAll('.js-checkout').forEach(function(btn){
+/* category nav highlight */
+var catBtns=document.querySelectorAll('.cat-btn');
+catBtns.forEach(function(btn){
   btn.addEventListener('click',function(){
-    if(typeof fbq==='function') fbq('track','InitiateCheckout');
+    btn.closest('nav,div').querySelectorAll('.cat-btn').forEach(function(b){b.classList.remove('active')});
+    btn.classList.add('active');
   });
 });
 </script>
